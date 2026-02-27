@@ -7,7 +7,7 @@ This project allows users to generate secure and customizable passwords directly
 
 ## 📸 Preview
 
-![Password Generator Screenshot](screenshot.png)
+![Password Generator Screenshot](img/screenshot.png)
 
 ---
 
